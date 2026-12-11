@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/jscr3ator?tab=repositories"><img src="https://img.shields.io/github/stars/jscr3ator?affiliations=OWNER&style=for-the-badge&label=Stars&labelColor=141418&color=e2b714&logo=github&logoColor=e2b714" alt="Total Stars" /></a>&nbsp;
-  <a href="https://www.jscreator.dev"><img src="https://img.shields.io/badge/jscreator.dev-Down_(Vercel_Limits)-141418?style=for-the-badge&labelColor=141418&logo=vercel&logoColor=e2b714" alt="Website Status" /></a>
+  <a href="https://www.jscreator.dev"><img src="https://img.shields.io/badge/jscreator.dev-141418?style=for-the-badge&labelColor=141418&logo=vercel&logoColor=e2b714" alt="Website Status" /></a>
 </p>
 
 <br />
